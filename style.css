@@ -1,0 +1,49 @@
+:root{font:17px/1.6 system-ui,sans-serif;color:#142942;background:#fff;--blue:#337cff;--tint:#f1f6ff;--line:#d7e3fa}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{overflow-wrap:anywhere}
+main,header,footer{max-width:70rem;margin:auto;padding:1rem clamp(1rem,5vw,4rem)}
+a{color:#1454be;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #925300;outline-offset:4px}
+header,nav,footer,.brand{display:flex;align-items:center;gap:.8rem 1.4rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;font-size:.92rem}
+.brand{font-size:1.35rem;font-weight:780;color:#142942;text-decoration:none;gap:.5rem}
+aside{background:#fff7e2;border-left:4px solid #ce8d00;color:#664500;padding:.7rem 1rem;font-size:.9rem}
+section{padding:2rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+.hero{background:var(--tint);padding:clamp(1rem,5vw,3rem);margin:1rem auto;border-radius:1.3rem;display:grid;grid-template-columns:1fr auto;align-items:center;gap:1rem}
+.hero img{width:128px}
+h1,h2,h3{line-height:1.18;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(1.9rem,4.6vw,3.8rem);margin:.7rem 0}
+h2{font-size:clamp(1.45rem,3vw,2rem);margin-bottom:1.2rem}
+h3{margin-bottom:.55rem;font-size:1.18rem}
+p,li{max-width:70ch}
+p+p,li+li{margin-top:.7rem}
+small{font-size:.84rem;font-weight:650;color:#134eae}
+.cta{display:inline-block;background:#174fb5;color:white;font-weight:650;border-radius:.68rem;text-decoration:none;padding:.6rem 1rem;margin-top:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
+article{border:1px solid var(--line);border-radius:1rem;padding:1.15rem}
+article small{display:block;width:2.4rem;text-align:center;border-radius:.75rem;border-top:3px solid var(--blue);background:var(--tint);padding:.26rem;margin-bottom:1rem}
+details{padding:.75rem 0}
+summary{cursor:pointer;font-weight:650;color:#174fb5}
+details p{padding:.65rem 0}
+ol{padding-left:1.5rem}
+li::marker{font-weight:bold;color:#174fb5}
+.policy{max-width:53rem}
+@media(max-width:620px){.hero{grid-template-columns:1fr}.hero img{display:none}header,nav{gap:.65rem}section{padding:1.4rem 0}}
+
+/* MSFlowKit static product documentation. */
+:root{font:16px/1.6 system-ui,sans-serif;--line:#dce5f2;--tint:#f3f7ff;color:#142942;background:#fff}
+main,header,footer{max-width:78rem;padding-inline:clamp(1rem,4vw,3rem)}
+header{min-height:84px;border-bottom:1px solid var(--line)}
+nav a{font-weight:550;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.draft-label{font-size:.84rem;color:#536580;padding:.45rem 0}
+.hero{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(1.25rem,3vw,2.4rem);padding:clamp(1.25rem,3vw,2.8rem);border:1px solid #e0e9fa;border-radius:20px;margin-top:.7rem;align-items:center}
+.hero h1{font-size:clamp(2rem,4.2vw,3.8rem);line-height:1.08;letter-spacing:-.05em}
+.hero p{color:#405773}.hero .hero-note{font-size:.86rem;margin-top:1.2rem;color:#536580}
+.hero-preview{margin:0;min-width:0}.hero .hero-preview img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 10px 24px #172e5220}
+figcaption{font-size:.76rem;color:#536580;text-align:center;padding-top:.45rem}
+.grid article{background:#fff;box-shadow:0 3px 12px #203b5a06;min-height:170px}
+.cta{padding:.75rem 1.15rem}.policy{max-width:54rem}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero .hero-preview img{max-width:640px;margin:auto}.hero h1{font-size:clamp(2rem,6vw,3.5rem)}}
+@media(max-width:480px){nav{font-size:.82rem}header{min-height:0;padding-block:1rem}.hero{padding:1.1rem}.hero-preview{margin-inline:0}.grid article{min-height:0}}
