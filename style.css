@@ -58,3 +58,29 @@ figcaption{font-size:.76rem;color:#536580;text-align:center;padding-top:.45rem}
 .store-button strong,.store-button small{display:block;color:inherit}
 .store-button small{margin-top:.21rem;font-size:.78rem;font-weight:550;color:#edf4ff}
 @media(max-width:360px){.store-button{gap:.65rem;padding-inline:.75rem}.store-icon{width:30px;height:30px}}
+
+/* Consistent site navigation: persistent sidebar and compact mobile disclosure. */
+.header-caption{font-size:.875rem;font-weight:600;color:#536580}
+.site-layout{display:grid;grid-template-columns:clamp(11rem,17vw,14rem) minmax(0,1fr);align-items:start;gap:clamp(1.15rem,3vw,2.4rem);max-width:78rem;margin:auto;padding:1.1rem clamp(1rem,4vw,3rem) 0}
+.site-layout>main{width:100%;min-width:0;margin:0;padding:0 0 1rem}
+.page-menu,.mobile-menu{background:#f7f9fd;border:1px solid #dfe8f6;border-radius:16px}
+.page-menu{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;margin-top:.7rem;padding:.7rem}
+.menu-title{font-size:.72rem;font-weight:750;letter-spacing:.045em;text-transform:uppercase;color:#536580;padding:.45rem .65rem}
+.section-nav{display:block}
+.section-nav ul{margin:0;padding:0;list-style:none;display:grid;gap:.22rem}
+.section-nav li{margin:0;min-width:0}
+.section-nav a{display:flex;align-items:center;gap:.6rem;min-height:44px;padding:.5rem .65rem;border-radius:9px;color:#294361;font-size:.88rem;font-weight:650;line-height:1.23;text-decoration:none}
+.section-nav a:is(:hover,[aria-current="page"]){background:#e8f0ff;color:#174fb5;text-decoration:none}
+.section-nav svg{color:#3668b6;flex:none}
+.mobile-menu{display:none}
+@media(max-width:850px){
+ .site-layout{display:block;padding-top:.8rem}
+ .page-menu{display:none}
+ .mobile-menu{display:block;margin:0 0 .85rem;padding:0}
+ .mobile-menu summary{display:flex;align-items:center;gap:.65rem;min-height:48px;padding:.55rem .85rem;list-style:none;color:#294361}
+ .mobile-menu summary::-webkit-details-marker{display:none}
+ .menu-chevron{margin-inline-start:auto}
+ .mobile-menu[open] .menu-chevron{transform:rotate(180deg)}
+ .mobile-menu .section-nav{padding:0 .45rem .45rem}
+}
+@media(max-width:480px){.header-caption{display:none}}
