@@ -48,14 +48,13 @@ figcaption{font-size:.76rem;color:#536580;text-align:center;padding-top:.45rem}
 @media(max-width:850px){.hero{grid-template-columns:1fr}.hero .hero-preview img{max-width:640px;margin:auto}.hero h1{font-size:clamp(2rem,6vw,3.5rem)}}
 @media(max-width:480px){nav{font-size:.82rem}header{min-height:0;padding-block:1rem}.hero{padding:1.1rem}.hero-preview{margin-inline:0}.grid article{min-height:0}}
 
-/* Browser installation links; shared by the hero and installation section. */
-.store-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11.2rem),1fr));gap:.65rem;max-width:29rem;margin-top:1rem}
-.store-button{display:flex;align-items:center;gap:.65rem;min-height:62px;padding:.65rem .8rem;border:1px solid transparent;border-radius:12px;line-height:1.25;text-decoration:none;box-shadow:0 4px 12px #163c7020}
+/* Shared install button with overlapping browser icons. */
+.store-button{display:inline-flex;align-items:center;gap:.8rem;max-width:100%;min-height:64px;margin-top:1rem;padding:.7rem 1rem;border:1px solid #1548a6;border-radius:14px;background:#174fb5;color:#fff;box-shadow:0 6px 16px #163c702d;line-height:1.25;text-decoration:none}
+.store-button:hover{background:#143e90}
+.store-icons{display:flex;align-items:center;flex:none;isolation:isolate}
+.store-icon{width:32px;height:32px;flex:none;display:block;border:2px solid #fff;border-radius:100%;background:#fff;box-shadow:0 1px 5px #14294235}
+.store-icon+.store-icon{margin-inline-start:-10px;z-index:1}
+.store-button-text{min-width:0}
 .store-button strong,.store-button small{display:block;color:inherit}
-.store-button small{margin-top:.22rem;font-size:.78rem;font-weight:550}
-.store-icon{width:32px;height:32px;flex:none}
-.store-chrome{background:#174fb5;color:#fff}
-.store-chrome:hover{background:#143e90}
-.store-yandex{background:#fff;border-color:#cddbf1;color:#142942}
-.store-yandex:hover{background:#e8f0ff;border-color:#94b1e4}
-.store-note,.hero .store-note{margin-top:.65rem;font-size:.8rem;color:#536580}
+.store-button small{margin-top:.21rem;font-size:.78rem;font-weight:550;color:#edf4ff}
+@media(max-width:360px){.store-button{gap:.65rem;padding-inline:.75rem}.store-icon{width:30px;height:30px}}
