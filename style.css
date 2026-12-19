@@ -84,3 +84,10 @@ figcaption{font-size:.76rem;color:#536580;text-align:center;padding-top:.45rem}
  .mobile-menu .section-nav{padding:0 .45rem .45rem}
 }
 @media(max-width:480px){.header-caption{display:none}}
+
+/* Keep the hero headline readable after adding the navigation column. */
+.site-layout .hero{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr)}
+.site-layout .hero>div{container-type:inline-size}
+.site-layout .hero h1{font-size:clamp(1.7rem,10cqi,3.35rem);overflow-wrap:normal}
+.section-nav a{overflow-wrap:normal}
+@media(max-width:1150px){.site-layout .hero{grid-template-columns:minmax(0,1fr)}}
